@@ -1,9 +1,9 @@
 name: 🦀 Issue Report
 description: Tell us what's going wrong (or what you'd love to see)
 title: "[<TYPE>]: <short description>"
-# The "triage" label must exist in the repository (gh label create triage): GitHub silently
-# ignores labels that do not exist.
-labels: ["triage"]
+# The "status:needs-triage" label must exist (managed by Terraform in ff-k8s/github-terraform):
+# GitHub silently ignores labels that do not exist.
+labels: ["status:needs-triage"]
 body:
   - type: markdown
     attributes:
